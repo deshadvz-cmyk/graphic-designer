@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>desha_web_school</title>
+    <link rel="icon" type="image/png" href="img/cxc.png">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+      <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;700;900&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- HERO -->
+  <div class="card" id="hero">
+    <div class="left">
+      <div class="nav">
+        <div onclick="scrollToSection('hero')">الرئيسية</div>
+        <div onclick="scrollToSection('books')">المشاريع</div>
+        <div onclick="scrollToSection('why')">لماذا أنا</div>
+        <div onclick="scrollToSection('footer')">تواصل</div>
+      </div>
+      <h1>DESHA</h1>
+      <p class="lead">رحلة في عالم الإبداع والتصميم، بأسلوب حديث وملهم.</p>
+
+      <div class="cta">
+        <button class="btn" onclick="scrollToSection('books')">
+          عرض المزيد
+          <span style="font-size:18px;">→</span>
+        </button>
+
+        <!-- زر واتساب بجانب عرض المزيد كما طلبت -->
+        <button class="btn whatsapp" id="whBtn">
+         واتساب
+          <i class="bx bxl-whatsapp"></i>
+        </button>
+      </div>
+    </div>
+
+    <div class="right">
+      <div class="circle"></div>
+      <div class="statue">
+        <img src="img/walp.png" alt="Akram Statue">
+      </div>
+    </div>
+
+    <div class="progress">
+      <div>01</div>
+      <div class="bar"><i></i></div>
+      <div>03</div>
+    </div>
+  </div>
+
+  <!-- projects -->
+
+  <section class="books" id="books">
+    <h2>مشاريعي</h2>
+    <div class="book-list">
+         <div class="book reveal">
+        <img src="img/CSS.png" >
+        <h3>تصميم غلاف</h3>
+        <p>تصميم احترافي لغلاف خدمة علي موقع خمسات</p>
+        
+      </div>
+      <div class="book reveal">
+        <img src="img/port.png">
+        <h3>كتابة محتوى مواقع</h3>
+       <p>كتابة محتوى متجر لبراند ملابس مستوحى من العربية للعود</p>
+      </div>
+      <!-- مشروع جديد -->
+      <div class="book reveal">
+          <img src="img/رفع المشاريع علي موقع GitHub.png" alt="مشروع جديد">
+          <h3>Thumbnail مقطع يوتيوب</h3>
+          <p>بعنوان:</p> <hr>
+          <p>كيفية رفع المشاريع علي استضافة GitHub</p>
+       
+      </div>
+    </div>
+  </section>
+
+<!-- WHY ME -->
+<section class="why-me" id="why">
+  <div class="why-card reveal">
+    <h3>لماذا تختارني؟</h3>
+    <p class="meta">مصمم جرافيك | فوتوشوب | تصميم إبداعي | تجربة بصرية رائعة</p>
+
+    <div class="why-list">
+      <div class="why-item"><i class="fa fa-check-circle"></i><div>خبرة في إنشاء تصاميم احترافية ومتناسقة.</div></div>
+      <div class="why-item"><i class="fa fa-palette"></i><div>تصاميم مبتكرة وجذابة بصرياً تلائم مختلف المشاريع.</div></div>
+      <div class="why-item"><i class="fa fa-mobile-alt"></i><div>تصميم مناسب لكل الشاشات والطباعة.</div></div>
+      <div class="why-item"><i class="fa fa-layer-group"></i><div>تنظيم الملفات والطبقات بطريقة سهلة للاستخدام والتعديل.</div></div>
+    </div>
+
+    <div style="margin-top:18px;display:flex;gap:12px;flex-wrap:wrap">
+      <div class="badge">Photoshop</div>
+      <div class="badge">Illustrator</div>
+      <div class="badge">UI/UX</div>
+      <div class="badge">Branding</div>
+    </div>
+  </div>
+
+  <div class="why-card reveal" style="max-width:360px">
+    <h3>خدماتي</h3>
+    <div class="why-list">
+      <div class="why-item"><i class="fa fa-paint-brush"></i><div>تصميم شعارات وهوية بصرية مميزة.</div></div>
+      <div class="why-item"><i class="fa fa-image"></i><div>تعديل الصور وإنشاء مؤثرات احترافية.</div></div>
+      <div class="why-item"><i class="fa fa-file-alt"></i><div>تصميم مواد تسويقية وبصرية للطباعة والويب.</div></div>
+    </div>
+
+    <div style="margin-top:18px">
+      <button class="btn whatsapp" id="whSmall">ابدأ مشروعك الآن</button>
+    </div>
+  </div>
+</section>
+
+
+  <!-- FOOTER -->
+<footer id="footer">
+  <p>© 2025 Desha All rights reserved.</p>
+ <div class="fager">
+      <a href="mailto:desha.dvz@gmail.com"><i class='bx bxl-gmail'></i></a>
+      <a href="https://wa.me/201026505945" target="_blank"><i class='bx bxl-whatsapp'></i></a>
+      <a href="https://github.com/gigamo7" target="_blank"><i class='bx bxl-github'></i></a>
+      <a href="https://www.linkedin.com/in/desha-elsayed-519188386/" target="_blank"><i class='bx bxl-linkedin-square'></i></a>
+    </div>
+</footer>
+
+<!-- Floating CTA buttons (احترافي + سلوكات) -->
+<div class="floating-cta">
+  <button class="mini wh" id="whFloat"><i class="bx bxl-whatsapp"></i> تواصل</button>
+</div>
+
+<script src="main.js"></script>
+
+</body>
+</html>
